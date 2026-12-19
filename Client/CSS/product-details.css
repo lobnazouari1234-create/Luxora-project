@@ -1,0 +1,175 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f6f2;
+    color: #222;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: white;
+}
+
+.logo {
+    color: #b08d57;
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #222;
+}
+
+.navbar a:hover {
+    color: #b08d57;
+}
+
+/* Product details */
+.details-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 25px;
+}
+
+/* Large product image */
+.product-image {
+    flex: 1;
+}
+
+.product-image img {
+    width: 100%;
+    max-height: 600px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 10px;
+    display: block;
+}
+
+/* Product information */
+.product-information {
+    flex: 1;
+}
+
+.category {
+    color: #b08d57;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.product-information h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.price {
+    font-size: 25px;
+    font-weight: bold;
+    color: #b08d57;
+    margin-bottom: 25px;
+}
+
+.description {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.availability {
+    margin-bottom: 20px;
+    color: #39834a;
+}
+
+/* Quantity */
+.quantity {
+    margin-bottom: 25px;
+}
+
+.quantity input {
+    width: 65px;
+    padding: 9px;
+    margin-left: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Buttons */
+.add-btn,
+.back-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 13px 25px;
+    margin: 5px 5px 5px 0;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.add-btn {
+    background-color: #b08d57;
+    color: white;
+}
+
+.add-btn:hover {
+    background-color: #222;
+}
+
+.back-btn {
+    border: 1px solid #b08d57;
+    color: #b08d57;
+}
+
+.back-btn:hover {
+    background-color: #b08d57;
+    color: white;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #222;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 750px) {
+    .details-container {
+        flex-direction: column;
+        gap: 30px;
+        margin: 30px auto;
+    }
+
+    .product-image,
+    .product-information {
+        width: 100%;
+    }
+
+    .product-information h1 {
+        font-size: 25px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
